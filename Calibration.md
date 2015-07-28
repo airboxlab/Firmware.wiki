@@ -6,18 +6,13 @@ Here's how the calibration works :
 
 
 ```
-#!c
 Please enter the delay between readings (in ms) : 
 10000
-
 ```
 
 - Choose the type of calibration you want, press 1 for PM, 2 for the temperature or 3 for the humidity
 
-
 ```
-#!c
-
 Please enter the delay between readings (in ms) : 
 20000
 Please chose the calibration type (1 for PM, 2 for temperature, 3 for Humidity) 
@@ -30,8 +25,6 @@ Please chose the calibration type (1 for PM, 2 for temperature, 3 for Humidity)
 
 
 ```
-#!c
-
 Please enter the delay between readings (in ms) : 
 10000
 Please chose the calibration type (1 for PM, 2 for temperature, 3 for Humidity) 
@@ -83,13 +76,9 @@ Press 1, 2, 3 to save the corresponding coefficient. Press 0 to skip saving.
 Coefficients saved
 ```
 
-
 - You're done, the calibration process is finished, you can see the calibrated value on the debug output via serial.
 
-
 ```
-#!c
-
 706879, VOC, VOC_RAW, CO2, VZ87_VOC, VZ87_CO2, SENSOR_1, SENSOR_2 PM*100, PM_Cal*100,TMP*100,PMP_Cal*100, HUM*100, HUM_Cal*100
 707055, 450, 328760, 882 ,0, 0, 0, 0, 0, 672, 672, 3036, 3047, 3778 ,3778
 712067, 450, 330633, 879 ,0, 0, 0, 0, 0, 690, 690, 3055, 3066, 3726 ,3726
