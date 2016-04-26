@@ -3,7 +3,8 @@
 
 * Main PCB embedded an ATMega32u4 and a [[CC3000|CC3000]]
 * You should build the firmware with User_firmware project
-* [[Calibration Firmware|Calibration]] project allows to calibrate the device and write value in eeprom
+* [[Calibration Firmware|Calibration]] project allows to calibrate the device and write value in eprom
+* Firmware was be build with AtmelStudio 6.1 with bin size optimisations (debugger board AVRDragon)
 
 ### Serial commands
 
